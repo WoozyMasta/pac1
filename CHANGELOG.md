@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning][].
 ### Removed
 -->
 
-## [0.1.0][] - 2026-xx-xx
+## [0.1.0][] - 2026-04-03
 
 ### Added
 
