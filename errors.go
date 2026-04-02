@@ -8,6 +8,8 @@ import "errors"
 
 // Sentinel errors for PAK operations. Use errors.Is in callers.
 var (
+	// ErrInvalidRDB means file is missing or has invalid FORM/RDBC layout.
+	ErrInvalidRDB = errors.New("invalid RDB file: missing or bad FORM/RDBC header")
 	// ErrInvalidHeader means the file is missing or has an invalid FORM/PAC1 header.
 	ErrInvalidHeader = errors.New("invalid PAK file: missing or bad FORM/PAC1 header")
 	// ErrInvalidChunk means one or more IFF chunks are malformed.
