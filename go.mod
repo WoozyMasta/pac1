@@ -1,4 +1,4 @@
-module github.com/woozymasta/pak1
+module github.com/woozymasta/pac1
 
 go 1.25.5
 
