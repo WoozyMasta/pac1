@@ -2,7 +2,7 @@
 // Copyright (c) 2026 WoozyMasta
 // Source: github.com/woozymasta/pak1
 
-package pak1
+package pac1
 
 import "strings"
 
