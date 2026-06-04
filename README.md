@@ -3,6 +3,12 @@
 Go package for reading, extracting, and packing Arma Reforger `PAC1` archives
 (`.pak`).
 
+## Installation
+
+```bash
+go get github.com/woozymasta/pac1
+```
+
 ## Current status
 
 Implemented:
