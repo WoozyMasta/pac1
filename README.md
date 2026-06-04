@@ -1,4 +1,4 @@
-# pak1
+# pac1
 
 Go package for reading, extracting, and packing Arma Reforger `PAC1` archives
 (`.pak`).
@@ -18,7 +18,7 @@ Implemented:
 ## API quick start
 
 ```go
-r, err := pak1.Open("data.pak")
+r, err := pac1.Open("data.pak")
 if err != nil {
   return err
 }
@@ -51,7 +51,7 @@ for i := range r.EntryCount() {
 Extract selected entries:
 
 ```go
-err = r.Extract(ctx, "out", pak1.ExtractOptions{
+err = r.Extract(ctx, "out", pac1.ExtractOptions{
   MaxWorkers: 4,
 })
 ```
@@ -59,7 +59,7 @@ err = r.Extract(ctx, "out", pak1.ExtractOptions{
 Pack from inputs:
 
 ```go
-res, err := pak1.PackFile(ctx, "out.pak", inputs, pak1.PackOptions{
+res, err := pac1.PackFile(ctx, "out.pak", inputs, pac1.PackOptions{
   Compress: []pathrules.Rule{
     {Action: pathrules.ActionInclude, Pattern: "*.txt"},
   },
@@ -73,12 +73,12 @@ _ = res
 Edit existing archive:
 
 ```go
-editor, err := pak1.OpenEditor("addon.pak", pak1.EditOptions{BackupKeep: 1})
+editor, err := pac1.OpenEditor("addon.pak", pac1.EditOptions{BackupKeep: 1})
 if err != nil {
   return err
 }
 
-if err := editor.Replace(pak1.Input{
+if err := editor.Replace(pac1.Input{
   Path: "scripts/main.c",
   Open: func() (io.ReadCloser, error) { return os.Open("scripts/main.c") },
 }); err != nil {

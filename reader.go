@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 WoozyMasta
-// Source: github.com/woozymasta/pak1
+// Source: github.com/woozymasta/pac1
 
 package pac1
 

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 WoozyMasta
-// Source: github.com/woozymasta/pak1
+// Source: github.com/woozymasta/pac1
 
 /*
-Package pak1 provides read, extract, pack, and transactional edit operations
+Package pac1 provides read, extract, pack, and transactional edit operations
 for Arma Reforger PAC1 (".pak") archives.
 
 The package parses FORM/PAC1 container layout and exposes file metadata from
@@ -23,7 +23,7 @@ Typical workflow:
 
 Example (open and read):
 
-	r, err := pak1.Open("data.pak")
+	r, err := pac1.Open("data.pak")
 	if err != nil {
 		return err
 	}
@@ -42,7 +42,7 @@ Example (open and read):
 
 Example (extract):
 
-	err = r.Extract(ctx, "out", pak1.ExtractOptions{
+	err = r.Extract(ctx, "out", pac1.ExtractOptions{
 		MaxWorkers: 4,
 	})
 	if err != nil {
@@ -51,7 +51,7 @@ Example (extract):
 
 Example (pack):
 
-	res, err := pak1.PackFile(ctx, "out.pak", inputs, pak1.PackOptions{})
+	res, err := pac1.PackFile(ctx, "out.pak", inputs, pac1.PackOptions{})
 	if err != nil {
 		return err
 	}
@@ -59,7 +59,7 @@ Example (pack):
 
 Example (transactional edit):
 
-	editor, err := pak1.OpenEditor("addon.pak", pak1.EditOptions{BackupKeep: 1})
+	editor, err := pac1.OpenEditor("addon.pak", pac1.EditOptions{BackupKeep: 1})
 	if err != nil {
 		return err
 	}
